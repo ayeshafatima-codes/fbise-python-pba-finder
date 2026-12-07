@@ -98,7 +98,7 @@ init_session()
 # Sidebar navigation
 # ------------------------------------------------------------
 with st.sidebar:
-    st.title("🐍 FBISE PBA Finder")
+    st.title("🐍 FBISE  Python PBA Practice & Weakness Finder")
     st.caption("Class XII Computer Science")
     st.markdown("---")
 
